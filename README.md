@@ -23,9 +23,10 @@ modes, charge separation).
   <img src="screenshots/evox-parts2.png" width="24%" alt="RedMagic Tools: side slider, cooling fan, Debian">
 </p>
 
-> [!IMPORTANT]
-> Needs an **unlocked bootloader**. Unofficial: not made or supported by the Evolution X team,
-> nubia or ZTE. You install it at your own risk.
+> [!WARNING]
+> **Flash at your own risk** — bricks, data loss, dead eFuse, all on you. Read the whole page first.
+> Needs an **unlocked bootloader**. Unofficial — not made or supported by the Evolution X team,
+> nubia or ZTE. No keybox is included.
 
 **Download:** [Releases](../../releases) (latest: **16.0-20261106.2**).
 
