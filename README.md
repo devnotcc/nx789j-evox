@@ -1,6 +1,6 @@
-# Evolution X 16 for the REDMAGIC 10 Pro / 10S Pro (NX789J)
+# Evolution X 17 for the REDMAGIC 10 Pro / 10S Pro (NX789J)
 
-Unofficial [Evolution X](https://evolution-x.org) 16 (Android 16) build for the nubia
+Unofficial [Evolution X](https://evolution-x.org) 17 (Android 17) build for the nubia
 REDMAGIC 10 Pro and 10S Pro (model **NX789J**), with Google apps, a KernelSU-Next + SUSFS
 kernel and **RedMagic Tools** for the hardware extras (cooling fan, side slider, performance
 modes, charge separation).
@@ -28,7 +28,7 @@ modes, charge separation).
 > Needs an **unlocked bootloader**. Unofficial — not made or supported by the Evolution X team,
 > nubia or ZTE. No keybox is included.
 
-**Download:** [Releases](../../releases) (latest: **16.0-20261106.2**).
+**Download:** [Releases](../../releases) (latest: **17.0-20261212**).
 
 ## What works
 
@@ -93,7 +93,7 @@ apps and data stay (the app does this by itself; manually, skip the wipe step).
 ## Source
 
 - Device tree (with every change to Evolution X source in `patches/evox`):
-  [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j) (branch `bka`)
+  [android_device_nubia_nx789j](https://github.com/devnotcc/android_device_nubia_nx789j) (branch `cnb`)
 - Vendor blobs (from RedMagicOS 11.0.4): [android_vendor_nubia_nx789j](https://github.com/devnotcc/android_vendor_nubia_nx789j)
 - Kernel (GKI 6.6.92 + KernelSU-Next + SUSFS): [android_kernel_nubia_nx789j](https://github.com/devnotcc/android_kernel_nubia_nx789j)
 
