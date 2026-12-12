@@ -1,6 +1,6 @@
-# Evolution X 17 for the REDMAGIC 10 Pro / 10S Pro (NX789J)
+# Evolution X 12.5 (Android 17) for the REDMAGIC 10 Pro / 10S Pro (NX789J)
 
-Unofficial [Evolution X](https://evolution-x.org) 17 (Android 17) build for the nubia
+Unofficial [Evolution X](https://evolution-x.org) 12.5 (Android 17) build for the nubia
 REDMAGIC 10 Pro and 10S Pro (model **NX789J**), with Google apps, a KernelSU-Next + SUSFS
 kernel and **RedMagic Tools** for the hardware extras (cooling fan, side slider, performance
 modes, charge separation).
