@@ -40,14 +40,13 @@ modes, charge separation).
 | Audio | Speakers with DTS sound (switches itself off on Bluetooth so earbuds sound right), call audio, louder media volume curve |
 | Wi-Fi, Bluetooth, NFC | Wi-Fi, Bluetooth audio (classic and LE audio), NFC |
 | Cameras | All rear cameras (main, ultra-wide, macro) through the stock RedMagic camera app |
-| RedMagic hardware | Cooling fan (manual, in games, while fast charging), side slider (flashlight and more), performance modes, temperatures |
+| RedMagic hardware | Cooling fan (manual, in games, while fast charging), side slider (flashlight and more), shoulder triggers (touch mapping & F7/F8 keys), RGB lighting (stock presets, per-zone 24-bit custom colors & smooth rainbow wave), performance modes, live CPU/battery temperatures, and an interactive 3D RedMagic Tools UI (with Classic List option) |
 | Root | KernelSU-Next with SUSFS built into the kernel (install the KernelSU Next manager app) |
 | Play Integrity and Wallet | Strong integrity and Google Wallet tap-to-pay work with your own keybox and the usual modules (no keybox is included) |
 | Debian | **Restart into Debian** in RedMagic Tools, when [Debian](https://github.com/devnotcc/nx789j-installer) is installed |
 
 ## What doesn't (yet)
 
-- **Not ported yet:** the shoulder triggers and the RGB lighting.
 - **Bluetooth call audio is sometimes silent**, seen with one earbud in and music playing when
   the call comes in. Being looked into.
 - The **Restart into Debian** description still says a plain restart brings you back to Android;
@@ -56,6 +55,10 @@ modes, charge separation).
 
 Found something else? [Open an issue](../../issues) with what you did and, if you can, a
 `adb logcat` from when it happened.
+
+## Support & Community
+
+- Telegram: [t.me/redmagic10pro](https://t.me/redmagic10pro) — not owned by me, but I will be active there for support and questions.
 
 ## Install
 
