@@ -28,7 +28,7 @@ modes, charge separation).
 > Needs an **unlocked bootloader**. Unofficial — not made or supported by the Evolution X team,
 > nubia or ZTE. No keybox is included.
 
-**Download:** [Releases](../../releases) (latest: **17.0-20261212**).
+**Download:** [Releases](../../releases) (latest: **17.0-20261214**).
 
 ## What works
 
