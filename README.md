@@ -69,11 +69,12 @@ You need an **unlocked bootloader** first. The free unlock for the 10 Pro is the
 Don't update the stock firmware to 11.0.13 or later before unlocking: the thread reports that
 it blocks the unlock.
 
-Tested on stock firmware **RedMagicOS 11.0.4** (baseband `...1.82720.133`). Firmware isn't
-replaced by this ROM. **RedMagicOS 11.0.5** (baseband `...1.82720.138`) is allowed as
-experimental: the phone keeps its newer modem firmware with this ROM's 11.0.4 radio libraries,
-so calls, mobile data or SIM detection might not work. Make a full backup first (installer: Tools →
-Back up every partition) and please report how it goes. Other versions aren't tested.
+Works on stock firmware **RedMagicOS 11.0.4** (baseband `...1.82720.133`) and **11.0.5**
+(baseband `...1.82720.138`). On both, everything works, including mobile data, calls and VoLTE
+(11.0.5 report: [nx789j-installer#1](https://github.com/devnotcc/nx789j-installer/issues/1#issuecomment-6722257866);
+if VoLTE calls drop to 3G, turn on VoLTE for the SIM in Settings → Network & internet → SIMs).
+Firmware isn't replaced by this ROM. Make a full backup first (installer: Tools → Back up every
+partition). Other versions aren't tested.
 
 ### Recommended: the installer app
 
