@@ -28,7 +28,7 @@ modes, charge separation).
 > Needs an **unlocked bootloader**. Unofficial — not made or supported by the Evolution X team,
 > nubia or ZTE. No keybox is included.
 
-**Download:** [Releases](../../releases) (latest: **17.0-20261214**).
+**Download:** [Releases](../../releases) (latest: **17.0-20261214**; TWRP zip with the Play Integrity spoof fix: **17.0-20261214.2**).
 
 ## What works
 
@@ -83,6 +83,12 @@ reads them back and checks the phone after it starts. Updates keep your apps and
 1. Set up the installer: see its [Getting started](https://github.com/devnotcc/nx789j-installer#getting-started).
 2. Pick **Evolution X** and follow the steps.
 
+### Update from TWRP: flashable zip
+
+Already on Evolution X from this repo, with [TWRP](https://github.com/devnotcc/nx789j-twrp)
+installed? Flash the release's `EvolutionX-…-nx789j-twrp.zip` like any custom ROM zip. Your
+apps and data stay. Download, join and flash: **[INSTALL-TWRP.md](INSTALL-TWRP.md)**.
+
 ### Manual: EDL with the toolbox's tools
 
 Step by step with `fh_loader`, for when you can't or don't want to use the app:
@@ -91,7 +97,8 @@ Step by step with `fh_loader`, for when you can't or don't want to use the app:
 ## Updating
 
 Install the new release the same way. Coming from an older Evolution X build of this ROM, your
-apps and data stay (the app does this by itself; manually, skip the wipe step).
+apps and data stay (the app does this by itself; manually, skip the wipe step; the TWRP zip
+never wipes).
 
 ## Source
 
