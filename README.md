@@ -2,8 +2,8 @@
 
 Unofficial [Evolution X](https://evolution-x.org) 12.5 (Android 17) build for the nubia
 REDMAGIC 10 Pro and 10S Pro (model **NX789J**), with Google apps, a KernelSU-Next + SUSFS
-kernel and **RedMagic Tools** for the hardware extras (cooling fan, side slider, performance
-modes, charge separation).
+kernel and **RedMagic Tools** for the hardware extras (cooling fan, side slider, RGB lighting,
+shoulder triggers, performance modes, charge separation).
 
 <p>
   <img src="screenshots/evox-lock.png" width="24%" alt="Lock screen">
@@ -14,13 +14,14 @@ modes, charge separation).
 <p>
   <img src="screenshots/evox-settings.png" width="24%" alt="Settings">
   <img src="screenshots/evox-evolver.png" width="24%" alt="The Evolver, Evolution X's customization settings">
-  <img src="screenshots/evox-about.png" width="24%" alt="About phone">
-  <img src="screenshots/evox-about2.png" width="24%" alt="About phone: Android 16, build number">
+  <img src="screenshots/evox-about.png" width="24%" alt="About phone: Android 17, build CP2A.260605.016">
+  <img src="screenshots/evox-about2.png" width="24%" alt="Model details: SM8750, 12 GB RAM, 2688 x 1216 at 144 Hz, 7050 mAh">
 </p>
 <p>
-  <img src="screenshots/evox-ksu.png" width="24%" alt="KernelSU-Next manager: built-in, SuSFS v2.3.0, Zygisk Next">
-  <img src="screenshots/evox-parts1.png" width="24%" alt="RedMagic Tools: performance mode, ambient display, charging">
-  <img src="screenshots/evox-parts2.png" width="24%" alt="RedMagic Tools: side slider, cooling fan, Debian">
+  <img src="screenshots/evox-ksu.png" width="24%" alt="KernelSU-Next manager: built-in, SuSFS v2.4.0, Zygisk Next">
+  <img src="screenshots/evox-parts-3d.png" width="24%" alt="RedMagic Tools: interactive 3D view of the phone, tap a part to control it">
+  <img src="screenshots/evox-parts-rgb.png" width="24%" alt="RedMagic Tools: RGB lighting modes">
+  <img src="screenshots/evox-parts1.png" width="24%" alt="RedMagic Tools list view: live thermals, fan, slider, power, hardware settings">
 </p>
 
 > [!WARNING]
