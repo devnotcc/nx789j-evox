@@ -6,8 +6,10 @@ How the `EvolutionX-<version>-nx789j-twrp.zip` releases are made.
   with `@VERSION@` filled in). It runs in TWRP's own shell (mksh).
 - **`make-twrp-zip.sh`**: builds the zip in the Evolution X build tree (Linux/WSL), from the
   stock-vendor `super_raw.img` and the same boot images the installer app's package uses. The paths
-  at the top are the ones on the build PC; change them for yours. `VER=... bash make-twrp-zip.sh`
-  sets the version.
+  at the top are the ones on the build PC; change them for yours. The defaults build Evolution X;
+  `ROM`, `NAME`, `X` (folder with `super_raw.img` + `vbmeta_system.img`), `VER` and `OUTDIR` build
+  any other ROM made the same way, such as the
+  [LineageOS](https://github.com/devnotcc/nx789j-lineageos) zips (example at the top of the script).
 
 ## What the zip does
 

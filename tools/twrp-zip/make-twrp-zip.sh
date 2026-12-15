@@ -1,12 +1,18 @@
 #!/bin/bash
-# Build a TWRP-flashable dirty-flash zip of Evolution X for NX789J from the stock-vendor
-# super_raw.img (stockvendor-evox.sh) + the boot chain of the installer's evox package.
+# Build a TWRP-flashable dirty-flash zip for NX789J from a stock-vendor super_raw.img + the boot
+# chain of the installer packages (same for Evolution X and LineageOS).
+# Defaults build Evolution X. LineageOS, e.g.:
+#   ROM="LineageOS" NAME=LineageOS-24.0-20261214-gapps X=/mnt/d/nx789j-build/los24-gapps \
+#   VER=24.0-20261214 OUTDIR=/mnt/c/zte/backup/out/los24-twrp bash make-twrp-zip.sh
 # Installer script: twrp-update-binary.sh (writes active slot only, verifies every write).
 set -euo pipefail
 B=$HOME/evox/out/host/linux-x86/bin; O=$HOME/evox/out/target/product/nx789j
-X=/mnt/c/zte/backup/out/evox-nx789j/edl-stockvendor; W=$HOME/lineage/twrpzip_work; S=$W/stage
+ROM=${ROM:-Evolution X}
+X=${X:-/mnt/c/zte/backup/out/evox-nx789j/edl-stockvendor}   # super_raw.img + vbmeta_system.img
+W=$HOME/lineage/twrpzip_work${TAG:+_$TAG}; S=$W/stage
 VER=${VER:-17.0-$(date -u -d @$(grep ^ro.build.date.utc $O/system/build.prop | cut -d= -f2) +%Y%m%d)}
-OUTZ=/mnt/c/zte/backup/out/evox-nx789j/EvolutionX-$VER-nx789j-twrp.zip
+NAME=${NAME:-EvolutionX-$VER}
+OUTZ=${OUTDIR:-/mnt/c/zte/backup/out/evox-nx789j}/$NAME-nx789j-twrp.zip; mkdir -p "$(dirname $OUTZ)"
 rm -rf $W; mkdir -p $W/img $S/META-INF/com/google/android; cd $W
 $B/lpunpack $X/super_raw.img img >/dev/null
 # slot-B variant of the same super (same extents) -> its on-disk 1 MiB head
@@ -27,11 +33,11 @@ cp /mnt/c/zte/backup/out/gki-susfs/boot_susfs240_linux.img $S/boot.img
 cp /mnt/c/zte/backup/out/gki-susfs/init_boot_clean.img $S/init_boot.img
 for p in vendor_boot dtbo vbmeta; do cp /mnt/c/zte/nx-packages/inputs/evox-full/$p.img $S/; done
 cp $X/vbmeta_system.img $S/
-sed "s/@VERSION@/$VER/" /mnt/c/zte/backup/tools/evox/twrp-update-binary.sh > $S/META-INF/com/google/android/update-binary
+sed -e "s/@VERSION@/$VER/" -e "s/@ROM@/$ROM/g" /mnt/c/zte/backup/tools/evox/twrp-update-binary.sh > $S/META-INF/com/google/android/update-binary
 echo "# dummy - update-binary is a shell script" > $S/META-INF/com/google/android/updater-script
 cat > $S/README.txt <<EOT
-Evolution X $VER for RedMagic 10 Pro / 10S Pro (NX789J) - TWRP flashable, DIRTY FLASH.
-Data is NOT erased. Only for phones that already run Evolution X from these builds.
+$ROM $VER for RedMagic 10 Pro / 10S Pro (NX789J) - TWRP flashable, DIRTY FLASH.
+Data is NOT erased. Only for phones that already run $ROM from these builds.
 Coming from another ROM: format data in TWRP first (Wipe > Format Data), or the phone will boot loop.
 Writes to the ACTIVE slot only: boot, init_boot, vendor_boot, dtbo, vbmeta, vbmeta_system, super.
 Firmware (bootloaders, modem, TrustZone) is never touched. Every write is read back and SHA-256 checked.

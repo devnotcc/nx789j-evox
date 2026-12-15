@@ -1,5 +1,5 @@
 #!/sbin/sh
-# NX789J Evolution X - TWRP flashable (dirty flash: data is NOT touched).
+# NX789J @ROM@ - TWRP flashable (dirty flash: data is NOT touched).
 # Writes the same set as the NX Installer's evox package: boot, init_boot, vendor_boot, dtbo,
 # vbmeta, vbmeta_system to the ACTIVE slot, and system/system_ext/product + stock vendor side
 # into super with logical-partition metadata for the active slot. Never touches firmware.
@@ -11,7 +11,7 @@ BB=/dev/block/by-name
 TMP=/tmp/nxevox; rm -rf $TMP; mkdir -p $TMP
 
 ui_print "================================="
-ui_print " Evolution X for NX789J (@VERSION@)"
+ui_print " @ROM@ for NX789J (@VERSION@)"
 ui_print " dirty flash - data is kept"
 ui_print "================================="
 
